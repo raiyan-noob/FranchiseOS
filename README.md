@@ -164,6 +164,8 @@ flowchart TD
 | POS | Product search, cart, payment, invoice |
 | Reports | Filters, charts, AI summary |
 
+**UI Prototype:** [FranchiseOS UI Prototype](https://walrus-mj96dh.my.canva.site/)
+
 ## Milestones
 
 | Milestone | Features to implement |
